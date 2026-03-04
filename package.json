@@ -1,0 +1,20 @@
+{
+  "name": "appenchi-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "Appenchi: Automated Solutions — WhatsApp Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "whatsapp-web.js": "^1.26.0",
+    "qrcode-terminal": "^0.12.0"
+  },
+  "keywords": ["whatsapp", "bot", "automation", "appenchi"],
+  "author": "Appenchi: Automated Solutions",
+  "license": "UNLICENSED"
+}
